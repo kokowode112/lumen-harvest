@@ -1,0 +1,5 @@
+out/
+*.keypair.json
+solana-keypair.json
+wallet.json
+.DS_Store
